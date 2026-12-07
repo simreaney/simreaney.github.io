@@ -22,4 +22,11 @@ In the final stage, we route the connected risk across the landscape, accumulati
 4. What do we now know?
 The maps allow us to compare locations to see which are most likely to be problem locations, and hence where we should prioritise restoration, such as catchment sensitive farming.
 
-SCIMAP is widely used within the UK and overseas to help spatially target mitigation works within catchments. The approach has been extended to consider microbial (FIO) diffuse pollution and the targeting of natural flood risk management measures within catchments. There is both a desktop version of the software and a web based version for the UK available at [my.SCIMAP](http://my.scimap.org.uk)
+SCIMAP is widely used within the UK and overseas to help spatially target mitigation works within catchments. The approach has been extended to consider microbial (FIO) diffuse pollution and the targeting of natural flood risk management measures within catchments. There is both a desktop version of the software and a web based version for the UK available at [my.SCIMAP](https://www.scimap.org.uk)
+
+## Software and applications
+
+- The [SCIMAP Toolkit for QGIS](/portfolio/scimap-qgis/), and [SCIMAP for GeoLibre](/portfolio/scimap-geolibre/), which runs in the web browser.
+- Catchment risk maps for the [River Axe](/portfolio/scimap-river-axe/), the [River Eden](/portfolio/scimap-river-eden/), [Fiji](/portfolio/scimap-fiji/), [Selwyn Waihora, New Zealand](/portfolio/scimap-selwyn-waihora/) and [Lake Victoria](/portfolio/scimap-lake-victoria/).
+- [Downstream](/portfolio/downstream/), a game built on SCIMAP.
+- [A range of model complexity](/portfolio/model-complexity/), comparing SCIMAP with CRUM3 and ThetaFlow.

@@ -16,6 +16,6 @@ Here we develop high-resolution quantitative modelling to
 
 Note that this work focuses on surface runoff transport, and subsurface pathways are not considered here.
 
-[Full text](https://www.epa.ie/publications/research/water/Research_Report_396.pdf)
+[Full text](https://www.epa.ie/publications/research/water/research-396.php)
 
 [Video overview](https://youtu.be/BNEe6rhUUng)

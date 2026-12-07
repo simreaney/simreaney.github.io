@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title>CRUM3 model structure</title>
+  <desc>The three parts of CRUM3: weather generation, the hillslope processes in every grid cell, and the river channel network.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="ahBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#257de0"/>
+    </marker>
+    <marker id="ahOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f47230"/>
+    </marker>
+    <marker id="ahAqua" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#00b894"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="470" rx="12" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="899" height="469" rx="12" fill="none" stroke="#e3e3e3"/>
+
+  <!-- ===================== Panel headers ===================== -->
+  <g font-size="15" font-weight="700" fill="#191919">
+    <text x="24" y="36"><tspan fill="#257de0">1</tspan><tspan dx="7">Weather</tspan></text>
+    <text x="236" y="36"><tspan fill="#257de0">2</tspan><tspan dx="7">Hillslope processes in every cell</tspan></text>
+    <text x="640" y="36"><tspan fill="#257de0">3</tspan><tspan dx="7">River network</tspan></text>
+  </g>
+  <line x1="214" y1="22" x2="214" y2="448" stroke="#ececec"/>
+  <line x1="622" y1="22" x2="622" y2="448" stroke="#ececec"/>
+
+  <!-- ===================== 1 Weather ===================== -->
+  <g transform="translate(44,58)">
+    <path d="M30,52 a22,22 0 0 1 6,-43 a30,30 0 0 1 56,-4 a22,22 0 0 1 36,18 a18,18 0 0 1 -4,29 z" fill="#eef2f6" stroke="#9aa7b4" stroke-width="1.5"/>
+    <g stroke="#257de0" stroke-width="2" stroke-linecap="round">
+      <line x1="44" y1="62" x2="38" y2="78"/>
+      <line x1="66" y1="62" x2="60" y2="78"/>
+      <line x1="88" y1="62" x2="82" y2="78"/>
+      <line x1="110" y1="62" x2="104" y2="78"/>
+    </g>
+  </g>
+  <g font-size="12.5" fill="#333">
+    <text x="24" y="168" font-weight="700" fill="#191919">Driven by</text>
+    <text x="24" y="190">Stochastic storm generator</text>
+    <text x="24" y="210">Rainfall series, 15 min to daily</text>
+    <text x="24" y="230">UKCP18 climate projections</text>
+    <text x="24" y="250">Gridded rain, temperature, PET</text>
+    <text x="24" y="284" font-weight="700" fill="#191919">Passes on</text>
+    <text x="24" y="306">Rain and snow</text>
+    <text x="24" y="326">Temperature</text>
+    <text x="24" y="346">Solar radiation</text>
+  </g>
+  <path d="M168,92 C200,92 218,92 296,92" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#ah)"/>
+
+  <!-- ===================== 2 Hillslope cell ===================== -->
+  <!-- column -->
+  <g>
+    <!-- canopy -->
+    <rect x="300" y="64" width="160" height="40" fill="#dcebd2"/>
+    <g fill="#7fae5f">
+      <ellipse cx="336" cy="80" rx="20" ry="11"/>
+      <ellipse cx="380" cy="76" rx="24" ry="12"/>
+      <ellipse cx="426" cy="81" rx="20" ry="11"/>
+    </g>
+    <g stroke="#6b5a3e" stroke-width="2"><line x1="336" y1="90" x2="336" y2="104"/><line x1="380" y1="87" x2="380" y2="104"/><line x1="426" y1="91" x2="426" y2="104"/></g>
+    <!-- surface -->
+    <rect x="300" y="104" width="160" height="26" fill="#e9e3d3"/>
+    <!-- root / plough layer -->
+    <rect x="300" y="130" width="160" height="78" fill="#d8b98a"/>
+    <!-- deeper soil -->
+    <rect x="300" y="208" width="160" height="88" fill="#b8956a"/>
+    <!-- groundwater -->
+    <rect x="300" y="296" width="160" height="86" fill="#9fb0ac"/>
+    <rect x="300" y="64" width="160" height="318" fill="none" stroke="#7a7a7a" stroke-width="1.2"/>
+    <g fill="#191919" font-size="12.5" font-weight="700">
+      <text x="380" y="122" text-anchor="middle" font-size="11.5" font-weight="400" fill="#333">depression store, snow</text>
+      <text x="380" y="166" text-anchor="middle">Root / plough</text>
+      <text x="380" y="182" text-anchor="middle">layer</text>
+      <text x="380" y="252" text-anchor="middle">Deeper soil</text>
+      <text x="380" y="338" text-anchor="middle">Groundwater</text>
+    </g>
+    <!-- vertical fluxes (left of column) -->
+    <g fill="none" stroke="#555" stroke-width="1.6">
+      <line x1="290" y1="112" x2="290" y2="150" marker-end="url(#ah)"/>
+      <line x1="290" y1="190" x2="290" y2="228" marker-end="url(#ah)"/>
+      <line x1="290" y1="278" x2="290" y2="316" marker-end="url(#ah)"/>
+    </g>
+    <g font-size="11.5" fill="#333" text-anchor="end">
+      <text x="282" y="128">Green–Ampt</text>
+      <text x="282" y="142">infiltration</text>
+      <text x="282" y="214">Drainage</text>
+      <text x="282" y="302">Recharge</text>
+    </g>
+    <!-- evapotranspiration -->
+    <line x1="452" y1="66" x2="452" y2="46" stroke="#555" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+    <text x="468" y="58" font-size="11.5" fill="#333">Evapotranspiration and</text>
+    <text x="468" y="72" font-size="11.5" fill="#333">interception loss</text>
+  </g>
+
+  <!-- lateral fluxes -->
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <line x1="462" y1="117" x2="640" y2="117" stroke="#257de0" marker-end="url(#ahBlue)"/>
+    <line x1="462" y1="190" x2="640" y2="190" stroke="#f47230" marker-end="url(#ahOrange)"/>
+    <line x1="462" y1="352" x2="640" y2="352" stroke="#00b894" marker-end="url(#ahAqua)"/>
+  </g>
+  <g font-size="12.5" fill="#191919" font-weight="700">
+    <text x="474" y="107">Overland flow</text>
+    <text x="474" y="180">Throughflow</text>
+    <text x="474" y="342">Groundwater flow</text>
+  </g>
+  <g font-size="11.5" fill="#555">
+    <text x="474" y="137">infiltration or</text>
+    <text x="474" y="151">saturation excess</text>
+    <text x="474" y="210">from a perched</text>
+    <text x="474" y="224">water table</text>
+    <text x="474" y="372">Darcy's law</text>
+  </g>
+  <g font-size="12.5" fill="#333">
+    <text x="236" y="408">Each cell passes water to its downslope neighbours</text>
+    <text x="236" y="426">using FD8 multiple flow directions, until it reaches</text>
+    <text x="236" y="444">a cell that drains to a river reach.</text>
+  </g>
+
+  <!-- ===================== 3 River network ===================== -->
+  <g fill="none" stroke="#257de0" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M700,74 L716,118 L728,160" stroke-width="2"/>
+    <path d="M800,82 L772,124 L752,166" stroke-width="2"/>
+    <path d="M656,206 L700,214 L736,226" stroke-width="2"/>
+    <path d="M856,180 L820,214 L790,240" stroke-width="2"/>
+    <path d="M728,160 L752,166" stroke-width="3"/>
+    <path d="M740,164 L738,226" stroke-width="3.5"/>
+    <path d="M738,226 L760,262 L790,240" stroke-width="4"/>
+    <path d="M760,262 L770,320 L782,372" stroke-width="5"/>
+    <path d="M664,312 L712,330 L770,320" stroke-width="2.5"/>
+  </g>
+  <g fill="#257de0">
+    <circle cx="740" cy="164" r="3"/><circle cx="738" cy="226" r="3"/><circle cx="760" cy="262" r="3"/><circle cx="770" cy="320" r="3"/>
+  </g>
+  <circle cx="782" cy="378" r="7" fill="#fff" stroke="#191919" stroke-width="2"/>
+  <text x="796" y="383" font-size="12.5" fill="#191919">Outlet</text>
+  <!-- hydrograph inset -->
+  <g transform="translate(796,392)">
+    <line x1="0" y1="44" x2="78" y2="44" stroke="#aaa"/>
+    <line x1="0" y1="4" x2="0" y2="44" stroke="#aaa"/>
+    <path d="M2,40 L14,40 C20,40 22,8 28,8 C34,8 40,30 52,36 C62,40 70,40 76,40" fill="none" stroke="#191919" stroke-width="1.8"/>
+  </g>
+  <g font-size="12.5" fill="#333">
+    <text x="640" y="402">Muskingum–Cunge</text>
+    <text x="640" y="418">reach routing</text>
+    <text x="640" y="438" fill="#555" font-size="11.5">Discharge, tracers and</text>
+    <text x="640" y="452" fill="#555" font-size="11.5">water parcels at monitored reaches</text>
+  </g>
+</svg>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <title>A range of model complexity</title>
+  <desc>SCIMAP, CRUM3 and ThetaFlow placed along a spectrum from simple, risk-based mapping to detailed soil physics.</desc>
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cce3fd"/>
+      <stop offset="100%" stop-color="#0e3d7e"/>
+    </linearGradient>
+    <linearGradient id="soilCol" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8b98a"/>
+      <stop offset="100%" stop-color="#9b7a50"/>
+    </linearGradient>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0e3d7e"/>
+    </marker>
+    <marker id="ahL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#84b9f3"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="420" rx="12" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="899" height="419" rx="12" fill="none" stroke="#e3e3e3"/>
+
+  <!-- ============ Card 1: SCIMAP ============ -->
+  <g transform="translate(20,20)">
+    <rect width="276" height="290" rx="10" fill="#fafafa" stroke="#e3e3e3"/>
+    <!-- risk grid -->
+    <g transform="translate(68,18)">
+      <g stroke="#fff" stroke-width="2">
+        <rect x="0"   y="0"  width="20" height="20" fill="#fde3d3"/><rect x="20"  y="0"  width="20" height="20" fill="#f9bd98"/><rect x="40"  y="0"  width="20" height="20" fill="#fde3d3"/><rect x="60"  y="0"  width="20" height="20" fill="#f6975f"/><rect x="80"  y="0"  width="20" height="20" fill="#fde3d3"/><rect x="100" y="0"  width="20" height="20" fill="#f9bd98"/><rect x="120" y="0"  width="20" height="20" fill="#fde3d3"/>
+        <rect x="0"   y="20" width="20" height="20" fill="#f9bd98"/><rect x="20"  y="20" width="20" height="20" fill="#f6975f"/><rect x="40"  y="20" width="20" height="20" fill="#f9bd98"/><rect x="60"  y="20" width="20" height="20" fill="#f47230"/><rect x="80"  y="20" width="20" height="20" fill="#f9bd98"/><rect x="100" y="20" width="20" height="20" fill="#fde3d3"/><rect x="120" y="20" width="20" height="20" fill="#fde3d3"/>
+        <rect x="0"   y="40" width="20" height="20" fill="#fde3d3"/><rect x="20"  y="40" width="20" height="20" fill="#f9bd98"/><rect x="40"  y="40" width="20" height="20" fill="#f47230"/><rect x="60"  y="40" width="20" height="20" fill="#a83f0e"/><rect x="80"  y="40" width="20" height="20" fill="#f6975f"/><rect x="100" y="40" width="20" height="20" fill="#f9bd98"/><rect x="120" y="40" width="20" height="20" fill="#fde3d3"/>
+        <rect x="0"   y="60" width="20" height="20" fill="#fde3d3"/><rect x="20"  y="60" width="20" height="20" fill="#fde3d3"/><rect x="40"  y="60" width="20" height="20" fill="#f6975f"/><rect x="60"  y="60" width="20" height="20" fill="#d45518"/><rect x="80"  y="60" width="20" height="20" fill="#f9bd98"/><rect x="100" y="60" width="20" height="20" fill="#fde3d3"/><rect x="120" y="60" width="20" height="20" fill="#fde3d3"/>
+      </g>
+      <path d="M70,0 L70,30 L64,50 L70,80" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="22" y="138" font-size="19" font-weight="700" fill="#191919">SCIMAP</text>
+    <text x="22" y="160" font-size="13" font-weight="700" fill="#2370cd">Risk-based mapping</text>
+    <g font-size="13" fill="#333" font-style="italic">
+      <text x="22" y="188">Where in a catchment is diffuse</text>
+      <text x="22" y="206">pollution most likely to come from?</text>
+    </g>
+    <g font-size="12.5" fill="#555">
+      <text x="22" y="238">Time-averaged, relative risk</text>
+      <text x="22" y="256">DEM, land cover and rainfall</text>
+      <text x="22" y="274">5 m grid, catchment to national</text>
+    </g>
+  </g>
+
+  <!-- ============ Card 2: CRUM3 ============ -->
+  <g transform="translate(312,20)">
+    <rect width="276" height="290" rx="10" fill="#fafafa" stroke="#e3e3e3"/>
+    <g transform="translate(46,18)">
+      <!-- mini column -->
+      <rect x="0" y="0" width="48" height="12" fill="#dcebd2"/>
+      <rect x="0" y="12" width="48" height="24" fill="#d8b98a"/>
+      <rect x="0" y="36" width="48" height="24" fill="#b8956a"/>
+      <rect x="0" y="60" width="48" height="20" fill="#9fb0ac"/>
+      <rect x="0" y="0" width="48" height="80" fill="none" stroke="#7a7a7a"/>
+      <g stroke-width="3" stroke-linecap="round">
+        <line x1="50" y1="8" x2="94" y2="8" stroke="#257de0"/>
+        <line x1="50" y1="26" x2="94" y2="26" stroke="#f47230"/>
+        <line x1="50" y1="70" x2="94" y2="70" stroke="#00b894"/>
+      </g>
+      <!-- mini network -->
+      <g fill="none" stroke="#257de0" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M104,2 L118,30" stroke-width="2"/>
+        <path d="M150,4 L130,32" stroke-width="2"/>
+        <path d="M118,30 L130,32 L126,56" stroke-width="3"/>
+        <path d="M100,64 L126,56 L134,80" stroke-width="4"/>
+      </g>
+      <!-- mini hydrograph -->
+      <g transform="translate(146,44)">
+        <line x1="0" y1="34" x2="40" y2="34" stroke="#aaa"/>
+        <path d="M1,31 L10,31 C14,31 15,6 19,6 C23,6 26,24 33,28 C36,30 38,31 40,31" fill="none" stroke="#191919" stroke-width="1.6"/>
+      </g>
+    </g>
+    <text x="22" y="138" font-size="19" font-weight="700" fill="#191919">CRUM3</text>
+    <text x="22" y="160" font-size="13" font-weight="700" fill="#2370cd">Distributed process model</text>
+    <g font-size="13" fill="#333" font-style="italic">
+      <text x="22" y="188">How do rain, soils, land cover and</text>
+      <text x="22" y="206">slopes combine to make river flow?</text>
+    </g>
+    <g font-size="12.5" fill="#555">
+      <text x="22" y="238">Minutes to years, full water balance</text>
+      <text x="22" y="256">Adds soils, weather and a channel network</text>
+      <text x="22" y="274">Grid of cells joined to river reaches</text>
+    </g>
+  </g>
+
+  <!-- ============ Card 3: ThetaFlow ============ -->
+  <g transform="translate(604,20)">
+    <rect width="276" height="290" rx="10" fill="#fafafa" stroke="#e3e3e3"/>
+    <g transform="translate(72,16)">
+      <!-- finely layered soil column -->
+      <rect x="0" y="0" width="54" height="84" fill="url(#soilCol)"/>
+      <g stroke="#ffffff" stroke-opacity="0.55" stroke-width="1">
+        <line x1="0" y1="6" x2="54" y2="6"/><line x1="0" y1="12" x2="54" y2="12"/><line x1="0" y1="18" x2="54" y2="18"/>
+        <line x1="0" y1="24" x2="54" y2="24"/><line x1="0" y1="30" x2="54" y2="30"/><line x1="0" y1="36" x2="54" y2="36"/>
+        <line x1="0" y1="42" x2="54" y2="42"/><line x1="0" y1="48" x2="54" y2="48"/><line x1="0" y1="54" x2="54" y2="54"/>
+        <line x1="0" y1="60" x2="54" y2="60"/><line x1="0" y1="66" x2="54" y2="66"/><line x1="0" y1="72" x2="54" y2="72"/>
+        <line x1="0" y1="78" x2="54" y2="78"/>
+      </g>
+      <rect x="0" y="0" width="54" height="84" fill="none" stroke="#7a7a7a"/>
+      <!-- moisture profile -->
+      <g transform="translate(70,0)">
+        <line x1="0" y1="0" x2="0" y2="84" stroke="#aaa"/>
+        <line x1="0" y1="0" x2="62" y2="0" stroke="#aaa"/>
+        <path d="M54,2 C50,10 30,14 22,26 C16,36 18,52 26,62 C32,70 40,76 44,82" fill="none" stroke="#257de0" stroke-width="2.2"/>
+        <text x="64" y="12" font-size="12" fill="#555" font-style="italic">θ</text>
+        <text x="-4" y="96" font-size="10.5" fill="#777">depth</text>
+      </g>
+    </g>
+    <text x="22" y="138" font-size="19" font-weight="700" fill="#191919">ThetaFlow</text>
+    <text x="22" y="160" font-size="13" font-weight="700" fill="#2370cd">Richards equation solver</text>
+    <g font-size="13" fill="#333" font-style="italic">
+      <text x="22" y="188">How does water move through</text>
+      <text x="22" y="206">the soil profile?</text>
+    </g>
+    <g font-size="12.5" fill="#555">
+      <text x="22" y="238">Adaptive sub-steps, soil physics</text>
+      <text x="22" y="256">Needs soil hydraulic properties</text>
+      <text x="22" y="274">Soil column, or a grid of columns</text>
+    </g>
+  </g>
+
+  <!-- ============ Spectrum ============ -->
+  <rect x="40" y="338" width="820" height="10" rx="5" fill="url(#spectrum)"/>
+  <text x="450" y="331" font-size="13" font-weight="700" fill="#191919" text-anchor="middle">Increasing process detail</text>
+  <g font-size="12.5" fill="#333">
+    <text x="40" y="372">Fewer parameters and less data</text>
+    <text x="40" y="390">Quick to run over large areas</text>
+    <text x="860" y="372" text-anchor="end">More processes, parameters and data</text>
+    <text x="860" y="390" text-anchor="end">More computing per square kilometre</text>
+  </g>
+</svg>

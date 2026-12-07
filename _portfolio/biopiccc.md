@@ -10,8 +10,6 @@ The project as a whole is looking at mapping those parts of the UK which are lik
 
 The research was funded by [EPSRC](http://www.epsrc.ac.uk "EPSRC") under the Adaptation and Resilience to a Changing Climate programme and is a joint project between Durham University and [Heriot-Watt University](http://www.hw.ac.uk/).
 
-[Further details (pdf)](http://www.euhpn.eu/sites/default/files/u2/BIOPICCCsummary.pdf)
-
 [Project website](http://www.dur.ac.uk/geography/research/researchprojects/biopiccc/)
 
 [Publication on heatwaves from this project](https://simreaney.github.io/publication/2012-01-01-Climate-change-and-health-and-social-care-Defining-future-hazard-vulnerability-and-risk-for-infrastructure-systems-supporting-older-peoples-health-care-in-England)
